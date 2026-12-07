@@ -11,6 +11,7 @@ This repository combines:
 - a lightweight frontend for interactive masking and filling
 
 It is designed as a small, readable, and hackable playground for latent representation learning and masked image modeling.
+<img width="1774" height="887" alt="JEPA Image Completion Architecture-infographic" src="https://github.com/user-attachments/assets/b9c2f756-4cea-434a-bc5c-9d63c0d21324" />
 
 ## Why this project?
 
@@ -42,7 +43,8 @@ The result is a model that can plausibly inpaint simple geometry while preservin
 ├── dataset.py              # Synthetic shape dataset generation
 ├── models.py               # JEPA encoder, predictor, decoder, feature fusion
 ├── train.py                # Training loop, checkpointing, metrics
-├── losses.py               # JEPA and reconstruction losses
+├── losses.py               # JEPA and reconstruction losses<img width="1774" height="887" alt="JEPA Image Completion Architecture-infographic" src="https://github.com/user-attachments/assets/c99b2192-c14a-4c49-9ae3-954af2432293" />
+
 ├── masking.py              # Mask generation utilities
 ├── postprocess.py          # Colour-region refinement / completion cleanup
 ├── server.py               # FastAPI inference API
